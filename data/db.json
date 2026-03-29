@@ -1,0 +1,243 @@
+{
+  "users": [
+    {
+      "id": "user-demo",
+      "name": "Kshiteej Sharma",
+      "handle": "@kshiteej",
+      "avatar": "KS",
+      "passwordHash": "0ead2060b65992dca4769af601a1b3a35ef38cfad2c2c465bb160ea764157c5d",
+      "channelId": "kshiteej-studio",
+      "subscriptions": [
+        "pixel-loft",
+        "data-ritual"
+      ],
+      "likedVideoIds": [],
+      "createdAt": "2026-03-01T09:00:00.000Z"
+    }
+  ],
+  "channels": [
+    {
+      "id": "kshiteej-studio",
+      "name": "Kshiteej Studio",
+      "handle": "@kshiteejstudio",
+      "avatar": "KS",
+      "subscribers": 1240,
+      "verified": false,
+      "description": "Uploads and experiments from the local full stack demo account."
+    },
+    {
+      "id": "pixel-loft",
+      "name": "Pixel Loft",
+      "handle": "@pixelloft",
+      "avatar": "PL",
+      "subscribers": 1284000,
+      "verified": true,
+      "description": "Studio builds, creator gear, and cinematic workspace breakdowns."
+    },
+    {
+      "id": "code-current",
+      "name": "Code Current",
+      "handle": "@codecurrent",
+      "avatar": "CC",
+      "subscribers": 842000,
+      "verified": true,
+      "description": "Modern frontend builds, architecture walkthroughs, and code-alongs."
+    },
+    {
+      "id": "wander-thread",
+      "name": "Wander Thread",
+      "handle": "@wanderthread",
+      "avatar": "WT",
+      "subscribers": 2160000,
+      "verified": true,
+      "description": "Travel cinema, street food stories, and atmosphere-heavy edits."
+    },
+    {
+      "id": "north-star",
+      "name": "North Star",
+      "handle": "@northstar",
+      "avatar": "NS",
+      "subscribers": 391000,
+      "verified": false,
+      "description": "Founder routines, focus systems, and calm productivity experiments."
+    },
+    {
+      "id": "data-ritual",
+      "name": "Data Ritual",
+      "handle": "@dataritual",
+      "avatar": "DR",
+      "subscribers": 507000,
+      "verified": true,
+      "description": "Accessible explainers on algorithms, analytics, and product decisions."
+    },
+    {
+      "id": "frequency-house",
+      "name": "Frequency House",
+      "handle": "@frequencyhouse",
+      "avatar": "FH",
+      "subscribers": 3010000,
+      "verified": true,
+      "description": "Performance videos with lighting-driven visual storytelling."
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-1774755180899",
+      "type": "embed",
+      "youtubeId": "M7lc1UVf-VE",
+      "videoPath": "",
+      "thumbnailPath": "",
+      "title": "Verification upload",
+      "description": "Published during automated verification.",
+      "category": "Testing",
+      "channelId": "kshiteej-studio",
+      "views": 1,
+      "likes": 0,
+      "uploadedAt": "2026-03-29T03:33:00.899Z",
+      "duration": "01:11",
+      "thumbnailGradient": "linear-gradient(135deg, #111827 0%, #2563eb 50%, #f97316 100%)",
+      "featured": false
+    },
+    {
+      "id": "vid-001",
+      "type": "embed",
+      "youtubeId": "3fumBcKC6RE",
+      "title": "Build a cinematic workspace setup from scratch",
+      "description": "A high-energy breakdown of lighting, camera framing, and desk design choices for a dream creator studio.",
+      "category": "Design",
+      "channelId": "pixel-loft",
+      "views": 1204000,
+      "likes": 82400,
+      "uploadedAt": "2026-03-25T09:00:00.000Z",
+      "duration": "14:28",
+      "thumbnailGradient": "linear-gradient(135deg, #111827 0%, #7c2d12 55%, #fb7185 100%)",
+      "featured": true
+    },
+    {
+      "id": "vid-002",
+      "type": "embed",
+      "youtubeId": "ysz5S6PUM-U",
+      "title": "JavaScript dashboard UI in one smooth sprint",
+      "description": "Watch a dashboard come together with layout systems, animation timing, and practical frontend shortcuts.",
+      "category": "Coding",
+      "channelId": "code-current",
+      "views": 842000,
+      "likes": 52120,
+      "uploadedAt": "2026-03-22T10:00:00.000Z",
+      "duration": "22:41",
+      "thumbnailGradient": "linear-gradient(135deg, #052e16 0%, #0f766e 45%, #38bdf8 100%)",
+      "featured": false
+    },
+    {
+      "id": "vid-003",
+      "type": "embed",
+      "youtubeId": "aqz-KE-bpKQ",
+      "title": "A street food tour that feels like a film trailer",
+      "description": "A fast-cut food journey through smoky grills, neon markets, and tiny local legends.",
+      "category": "Travel",
+      "channelId": "wander-thread",
+      "views": 2600001,
+      "likes": 146300,
+      "uploadedAt": "2026-03-27T06:00:00.000Z",
+      "duration": "11:03",
+      "thumbnailGradient": "linear-gradient(135deg, #431407 0%, #ea580c 50%, #facc15 100%)",
+      "featured": false
+    },
+    {
+      "id": "vid-004",
+      "type": "embed",
+      "youtubeId": "ScMzIvxBSi4",
+      "title": "Morning routines of focused founders",
+      "description": "How ambitious teams design mornings for energy, deep work, and calmer meetings.",
+      "category": "Lifestyle",
+      "channelId": "north-star",
+      "views": 516000,
+      "likes": 27890,
+      "uploadedAt": "2026-03-24T07:45:00.000Z",
+      "duration": "9:54",
+      "thumbnailGradient": "linear-gradient(135deg, #172554 0%, #4338ca 50%, #a78bfa 100%)",
+      "featured": false
+    },
+    {
+      "id": "vid-005",
+      "type": "embed",
+      "youtubeId": "M7lc1UVf-VE",
+      "title": "How streaming platforms recommend your next video",
+      "description": "A creator-friendly explainer on recommendation signals, watch time, and content clustering.",
+      "category": "Education",
+      "channelId": "data-ritual",
+      "views": 389000,
+      "likes": 19410,
+      "uploadedAt": "2026-03-08T15:00:00.000Z",
+      "duration": "17:08",
+      "thumbnailGradient": "linear-gradient(135deg, #1f2937 0%, #b45309 42%, #f97316 100%)",
+      "featured": false
+    },
+    {
+      "id": "vid-006",
+      "type": "embed",
+      "youtubeId": "dQw4w9WgXcQ",
+      "title": "Live crowd energy, remixed into a visual experience",
+      "description": "A performance-driven music upload with motion-heavy visuals and audience-scale sound.",
+      "category": "Music",
+      "channelId": "frequency-house",
+      "views": 4100000,
+      "likes": 188800,
+      "uploadedAt": "2026-02-21T20:00:00.000Z",
+      "duration": "3:32",
+      "thumbnailGradient": "linear-gradient(135deg, #3b0764 0%, #be185d 45%, #fb7185 100%)",
+      "featured": false
+    }
+  ],
+  "comments": [
+    {
+      "id": "com-001",
+      "videoId": "vid-001",
+      "authorId": null,
+      "author": "Maya J",
+      "avatar": "MJ",
+      "content": "The lighting section alone was worth the watch. Super clean breakdown.",
+      "createdAt": "2026-03-28T08:30:00.000Z"
+    },
+    {
+      "id": "com-002",
+      "videoId": "vid-001",
+      "authorId": null,
+      "author": "Nikhil Dev",
+      "avatar": "ND",
+      "content": "Love that this balances aesthetics with practical desk ergonomics.",
+      "createdAt": "2026-03-28T11:15:00.000Z"
+    },
+    {
+      "id": "com-003",
+      "videoId": "vid-002",
+      "authorId": null,
+      "author": "Sara P",
+      "avatar": "SP",
+      "content": "Would watch a full API integration part two for this.",
+      "createdAt": "2026-03-27T14:00:00.000Z"
+    },
+    {
+      "id": "com-004",
+      "videoId": "vid-005",
+      "authorId": null,
+      "author": "Devon L",
+      "avatar": "DL",
+      "content": "Best non-handwavy explanation of recommendation systems I have seen lately.",
+      "createdAt": "2026-03-19T12:40:00.000Z"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "pl-001",
+      "title": "Continue Watching",
+      "videoIds": [
+        "vid-1774755180899",
+        "vid-002",
+        "vid-005",
+        "vid-003",
+        "vid-004"
+      ]
+    }
+  ]
+}

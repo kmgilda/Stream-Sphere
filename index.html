@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreamSphere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand__icon">S</div>
+        <div>
+          <p class="brand__eyebrow">Full Stack Video App</p>
+          <h1>StreamSphere</h1>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav">
+        <button class="nav-link nav-link--active" data-nav="home">Home</button>
+        <button class="nav-link" data-nav="explore">Explore</button>
+        <button class="nav-link" data-nav="subscriptions">Subscriptions</button>
+        <button class="nav-link" data-nav="studio">Studio</button>
+      </nav>
+
+      <section class="sidebar__panel">
+        <div class="sidebar__row">
+          <p class="sidebar__label">Subscribed channels</p>
+          <span class="sidebar__hint" id="subscriptionCount"></span>
+        </div>
+        <div class="creator-list" id="creatorList"></div>
+      </section>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button" id="menuButton" aria-label="Toggle sidebar">
+          <span></span><span></span><span></span>
+        </button>
+
+        <form class="searchbar" id="searchForm">
+          <input id="searchInput" type="search" placeholder="Search videos, creators, or categories">
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="topbar__actions">
+          <button class="ghost-pill" id="openUploadButton">Upload</button>
+          <button class="ghost-pill" id="authButton">Sign in</button>
+          <button class="profile-pill hidden" id="viewerAvatar">KS</button>
+        </div>
+      </header>
+
+      <section class="route-banner" id="routeBanner"></section>
+      <section class="hero" id="hero"></section>
+      <section class="chips" id="categoryChips"></section>
+
+      <section class="dashboard-grid">
+        <section>
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__eyebrow">Recommended right now</p>
+              <h2>Discover your next rabbit hole</h2>
+            </div>
+            <button class="ghost-pill ghost-pill--dark" id="refreshButton">Refresh feed</button>
+          </div>
+          <section class="video-grid" id="videoGrid"></section>
+        </section>
+
+        <aside class="studio-panel">
+          <div class="section-heading section-heading--tight">
+            <div>
+              <p class="section-heading__eyebrow">Studio snapshot</p>
+              <h2>Creator tools</h2>
+            </div>
+          </div>
+          <div class="studio-stats" id="studioStats"></div>
+          <div class="queue-list" id="queueList"></div>
+        </aside>
+      </section>
+
+      <section class="rail rail--split">
+        <div>
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__eyebrow">Platform momentum</p>
+              <h2>Trending now</h2>
+            </div>
+          </div>
+          <div class="trend-grid" id="trendGrid"></div>
+        </div>
+
+        <div>
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__eyebrow">Conversation</p>
+              <h2>Latest comments</h2>
+            </div>
+          </div>
+          <div class="comment-feed" id="commentFeed"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="watch-modal" id="watchModal">
+    <div class="watch-modal__content">
+      <button class="watch-modal__close" id="closeModal" aria-label="Close player">x</button>
+      <div class="watch-layout">
+        <div>
+          <div class="watch-player" id="watchPlayer"></div>
+          <div class="watch-meta">
+            <p class="section-heading__eyebrow">Now playing</p>
+            <h3 id="watchTitle"></h3>
+            <p id="watchDescription"></p>
+            <div class="watch-channel" id="watchChannel"></div>
+            <div class="watch-actions">
+              <button class="ghost-pill ghost-pill--dark" id="likeButton">Like</button>
+              <button class="ghost-pill" id="subscribeButton">Subscribe</button>
+              <button class="ghost-pill" id="copyLinkButton">Copy link</button>
+            </div>
+            <div class="watch-stats">
+              <span id="watchViews"></span>
+              <span id="watchLikes"></span>
+              <span id="watchLength"></span>
+              <span id="watchCategory"></span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="watch-sidepanel">
+          <div class="section-heading section-heading--tight">
+            <div>
+              <p class="section-heading__eyebrow">Comments</p>
+              <h2 id="commentCountTitle">0 comments</h2>
+            </div>
+          </div>
+          <form class="comment-form" id="commentForm">
+            <textarea id="commentContent" rows="3" placeholder="Add a comment"></textarea>
+            <button type="submit" class="ghost-pill ghost-pill--dark">Post comment</button>
+          </form>
+          <div class="modal-comments" id="modalComments"></div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="upload-modal" id="uploadModal">
+    <div class="upload-modal__content">
+      <button class="watch-modal__close" id="closeUploadModal" aria-label="Close upload form">x</button>
+      <div class="section-heading section-heading--tight">
+        <div>
+          <p class="section-heading__eyebrow">Creator studio</p>
+          <h2>Publish a video</h2>
+        </div>
+      </div>
+      <form class="upload-form" id="uploadForm">
+        <div class="mode-toggle" id="uploadModeToggle">
+          <button class="chip chip--active" type="button" data-upload-mode="embed">YouTube embed</button>
+          <button class="chip" type="button" data-upload-mode="upload">Local file</button>
+        </div>
+        <input id="uploadTitle" type="text" placeholder="Video title" required>
+        <textarea id="uploadDescription" rows="4" placeholder="Description" required></textarea>
+        <div class="form-grid">
+          <input id="uploadDuration" type="text" placeholder="Duration e.g. 12:34" required>
+          <input id="uploadCategory" type="text" placeholder="Category" required>
+        </div>
+        <div id="embedFields">
+          <input id="uploadYoutubeId" type="text" placeholder="YouTube video ID">
+        </div>
+        <div id="fileFields" class="hidden">
+          <label class="file-input">
+            <span>Video file</span>
+            <input id="uploadVideoFile" type="file" accept="video/*">
+          </label>
+        </div>
+        <label class="file-input">
+          <span>Thumbnail image</span>
+          <input id="uploadThumbnailFile" type="file" accept="image/*">
+        </label>
+        <input id="uploadGradient" type="text" placeholder="Fallback thumbnail gradient CSS (optional)">
+        <button type="submit" class="ghost-pill ghost-pill--dark">Publish video</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="auth-modal" id="authModal">
+    <div class="upload-modal__content auth-modal__content">
+      <button class="watch-modal__close" id="closeAuthModal" aria-label="Close auth form">x</button>
+      <div class="section-heading section-heading--tight">
+        <div>
+          <p class="section-heading__eyebrow">Account</p>
+          <h2>Sign in or create an account</h2>
+        </div>
+      </div>
+      <div class="mode-toggle" id="authModeToggle">
+        <button class="chip chip--active" type="button" data-auth-mode="login">Sign in</button>
+        <button class="chip" type="button" data-auth-mode="signup">Create account</button>
+      </div>
+      <form class="upload-form" id="authForm">
+        <input id="authName" type="text" placeholder="Full name">
+        <input id="authHandle" type="text" placeholder="@handle or name">
+        <input id="authPassword" type="password" placeholder="Password" required>
+        <button type="submit" class="ghost-pill ghost-pill--dark">Continue</button>
+      </form>
+      <p class="auth-help">Demo login: `@kshiteej` with password `demo1234`.</p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
