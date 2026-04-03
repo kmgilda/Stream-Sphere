@@ -1,4 +1,4 @@
-# StreamSphere Full Stack Clone
+# StreamSphere
 
 StreamSphere now includes all three upgrades:
 
